@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-context-eval-kit"
+version = "0.1.0"
+description = "Prompt templates, context engineering, tool use, and evaluations for LLM apps - dependency-free Python."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
